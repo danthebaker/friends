@@ -33,6 +33,12 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# raw transcript data (re-scrape if needed)
+/data/raw/
+
+# embeddings (regenerate with: npx tsx scripts/build-embeddings.ts)
+/data/embeddings/
+
 # vercel
 .vercel
 
